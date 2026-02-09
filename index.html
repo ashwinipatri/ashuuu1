@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow — Get Things Done</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>TaskFlow</h1>
+      <p class="tagline">One task at a time</p>
+    </header>
+
+    <main class="main">
+      <form class="add-task" id="addTaskForm">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+          maxlength="120"
+        >
+        <button type="submit" id="addBtn" aria-label="Send task">Send</button>
+      </form>
+
+      <div class="filters">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="active">Active</button>
+        <button type="button" class="filter" data-filter="completed">Completed</button>
+      </div>
+
+      <ul class="task-list" id="taskList"></ul>
+
+      <div class="stats" id="stats">
+        <span id="countText">0 tasks</span>
+        <button type="button" class="clear-completed" id="clearCompleted">Clear completed</button>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>Double-click a task to edit · Press Enter to save</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
